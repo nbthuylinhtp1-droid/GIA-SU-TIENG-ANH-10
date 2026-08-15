@@ -1,0 +1,6 @@
+{
+  "name": "Gia Sư Tiếng Anh Lớp 10",
+  "description": "Nền tảng ôn tập, luyện thi và gia sư học tập Tiếng Anh 10 Global Success. Tác giả: Thạc sĩ, Nhà giáo Ưu tú Nguyễn Bùi Thùy Linh.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
